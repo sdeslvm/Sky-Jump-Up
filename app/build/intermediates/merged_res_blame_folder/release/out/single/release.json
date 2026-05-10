@@ -1,0 +1,234 @@
+[
+    {
+        "merged": "com.example.doodlejump.app-merged_res-46:/drawable_achievement_block_tier1_unlocked.png.flat",
+        "source": "com.example.doodlejump.app-main-47:/drawable/achievement_block_tier1_unlocked.png"
+    },
+    {
+        "merged": "com.example.doodlejump.app-merged_res-46:/drawable_character.png.flat",
+        "source": "com.example.doodlejump.app-main-47:/drawable/character.png"
+    },
+    {
+        "merged": "com.example.doodlejump.app-merged_res-46:/drawable_bonus_spring.png.flat",
+        "source": "com.example.doodlejump.app-main-47:/drawable/bonus_spring.png"
+    },
+    {
+        "merged": "com.example.doodlejump.app-merged_res-46:/drawable_btn_play_again.png.flat",
+        "source": "com.example.doodlejump.app-main-47:/drawable/btn_play_again.png"
+    },
+    {
+        "merged": "com.example.doodlejump.app-merged_res-46:/drawable_icon_achievement.png.flat",
+        "source": "com.example.doodlejump.app-main-47:/drawable/icon_achievement.png"
+    },
+    {
+        "merged": "com.example.doodlejump.app-merged_res-46:/drawable_icon_title.png.flat",
+        "source": "com.example.doodlejump.app-main-47:/drawable/icon_title.png"
+    },
+    {
+        "merged": "com.example.doodlejump.app-merged_res-46:/drawable_btn_continue.png.flat",
+        "source": "com.example.doodlejump.app-main-47:/drawable/btn_continue.png"
+    },
+    {
+        "merged": "com.example.doodlejump.app-merged_res-46:/drawable_monster.png.flat",
+        "source": "com.example.doodlejump.app-main-47:/drawable/monster.png"
+    },
+    {
+        "merged": "com.example.doodlejump.app-merged_res-46:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.doodlejump.app-main-47:/mipmap-mdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.doodlejump.app-merged_res-46:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "com.example.doodlejump.app-main-47:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.doodlejump.app-merged_res-46:/drawable_bg_win.png.flat",
+        "source": "com.example.doodlejump.app-main-47:/drawable/bg_win.png"
+    },
+    {
+        "merged": "com.example.doodlejump.app-merged_res-46:/drawable_achievement_block_tier3_unlocked.png.flat",
+        "source": "com.example.doodlejump.app-main-47:/drawable/achievement_block_tier3_unlocked.png"
+    },
+    {
+        "merged": "com.example.doodlejump.app-merged_res-46:/drawable_bonus_rocket.png.flat",
+        "source": "com.example.doodlejump.app-main-47:/drawable/bonus_rocket.png"
+    },
+    {
+        "merged": "com.example.doodlejump.app-merged_res-46:/drawable_btn_menu.png.flat",
+        "source": "com.example.doodlejump.app-main-47:/drawable/btn_menu.png"
+    },
+    {
+        "merged": "com.example.doodlejump.app-merged_res-46:/drawable_bg_achievements.png.flat",
+        "source": "com.example.doodlejump.app-main-47:/drawable/bg_achievements.png"
+    },
+    {
+        "merged": "com.example.doodlejump.app-merged_res-46:/drawable_btn_share.png.flat",
+        "source": "com.example.doodlejump.app-main-47:/drawable/btn_share.png"
+    },
+    {
+        "merged": "com.example.doodlejump.app-merged_res-46:/drawable_platform_breakable.png.flat",
+        "source": "com.example.doodlejump.app-main-47:/drawable/platform_breakable.png"
+    },
+    {
+        "merged": "com.example.doodlejump.app-merged_res-46:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "com.example.doodlejump.app-main-47:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.doodlejump.app-merged_res-46:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.doodlejump.app-main-47:/mipmap-xxxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.doodlejump.app-merged_res-46:/mipmap-xhdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.example.doodlejump.app-main-47:/mipmap-xhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.example.doodlejump.app-merged_res-46:/drawable_btn_sfx_off.png.flat",
+        "source": "com.example.doodlejump.app-main-47:/drawable/btn_sfx_off.png"
+    },
+    {
+        "merged": "com.example.doodlejump.app-merged_res-46:/drawable_score_icon.png.flat",
+        "source": "com.example.doodlejump.app-main-47:/drawable/score_icon.png"
+    },
+    {
+        "merged": "com.example.doodlejump.app-merged_res-46:/mipmap-xxxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.example.doodlejump.app-main-47:/mipmap-xxxhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.example.doodlejump.app-merged_res-46:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "com.example.doodlejump.app-main-47:/mipmap-xxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.doodlejump.app-merged_res-46:/drawable_platform_moving.png.flat",
+        "source": "com.example.doodlejump.app-main-47:/drawable/platform_moving.png"
+    },
+    {
+        "merged": "com.example.doodlejump.app-merged_res-46:/drawable_ic_launcher.png.flat",
+        "source": "com.example.doodlejump.app-main-47:/drawable/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.doodlejump.app-merged_res-46:/drawable_bonus_shield.png.flat",
+        "source": "com.example.doodlejump.app-main-47:/drawable/bonus_shield.png"
+    },
+    {
+        "merged": "com.example.doodlejump.app-merged_res-46:/drawable_bg_lose.png.flat",
+        "source": "com.example.doodlejump.app-main-47:/drawable/bg_lose.png"
+    },
+    {
+        "merged": "com.example.doodlejump.app-merged_res-46:/drawable_bg_game.png.flat",
+        "source": "com.example.doodlejump.app-main-47:/drawable/bg_game.png"
+    },
+    {
+        "merged": "com.example.doodlejump.app-merged_res-46:/drawable_btn_settings.png.flat",
+        "source": "com.example.doodlejump.app-main-47:/drawable/btn_settings.png"
+    },
+    {
+        "merged": "com.example.doodlejump.app-merged_res-46:/drawable_btn_music_on.png.flat",
+        "source": "com.example.doodlejump.app-main-47:/drawable/btn_music_on.png"
+    },
+    {
+        "merged": "com.example.doodlejump.app-merged_res-46:/drawable_score_bg.png.flat",
+        "source": "com.example.doodlejump.app-main-47:/drawable/score_bg.png"
+    },
+    {
+        "merged": "com.example.doodlejump.app-merged_res-46:/drawable_achievement_block_tier2_locked.png.flat",
+        "source": "com.example.doodlejump.app-main-47:/drawable/achievement_block_tier2_locked.png"
+    },
+    {
+        "merged": "com.example.doodlejump.app-merged_res-46:/drawable_bg_settings.png.flat",
+        "source": "com.example.doodlejump.app-main-47:/drawable/bg_settings.png"
+    },
+    {
+        "merged": "com.example.doodlejump.app-merged_res-46:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "com.example.doodlejump.app-main-47:/mipmap-mdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.doodlejump.app-merged_res-46:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.doodlejump.app-main-47:/mipmap-hdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.doodlejump.app-merged_res-46:/drawable_achievement_block_tier3_locked.png.flat",
+        "source": "com.example.doodlejump.app-main-47:/drawable/achievement_block_tier3_locked.png"
+    },
+    {
+        "merged": "com.example.doodlejump.app-merged_res-46:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.example.doodlejump.app-main-47:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.example.doodlejump.app-merged_res-46:/drawable_btn_music_off.png.flat",
+        "source": "com.example.doodlejump.app-main-47:/drawable/btn_music_off.png"
+    },
+    {
+        "merged": "com.example.doodlejump.app-merged_res-46:/drawable_achievement_block_tier2_unlocked.png.flat",
+        "source": "com.example.doodlejump.app-main-47:/drawable/achievement_block_tier2_unlocked.png"
+    },
+    {
+        "merged": "com.example.doodlejump.app-merged_res-46:/mipmap-hdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.example.doodlejump.app-main-47:/mipmap-hdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.example.doodlejump.app-merged_res-46:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.doodlejump.app-main-47:/mipmap-xxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.doodlejump.app-merged_res-46:/drawable_btn_play.png.flat",
+        "source": "com.example.doodlejump.app-main-47:/drawable/btn_play.png"
+    },
+    {
+        "merged": "com.example.doodlejump.app-merged_res-46:/drawable_btn_achievements.png.flat",
+        "source": "com.example.doodlejump.app-main-47:/drawable/btn_achievements.png"
+    },
+    {
+        "merged": "com.example.doodlejump.app-merged_res-46:/drawable_platform_normal.png.flat",
+        "source": "com.example.doodlejump.app-main-47:/drawable/platform_normal.png"
+    },
+    {
+        "merged": "com.example.doodlejump.app-merged_res-46:/drawable_btn_menu_game.png.flat",
+        "source": "com.example.doodlejump.app-main-47:/drawable/btn_menu_game.png"
+    },
+    {
+        "merged": "com.example.doodlejump.app-merged_res-46:/drawable_bg_menu.png.flat",
+        "source": "com.example.doodlejump.app-main-47:/drawable/bg_menu.png"
+    },
+    {
+        "merged": "com.example.doodlejump.app-merged_res-46:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "com.example.doodlejump.app-main-47:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.doodlejump.app-merged_res-46:/drawable_btn_restart.png.flat",
+        "source": "com.example.doodlejump.app-main-47:/drawable/btn_restart.png"
+    },
+    {
+        "merged": "com.example.doodlejump.app-merged_res-46:/drawable_btn_sfx_on.png.flat",
+        "source": "com.example.doodlejump.app-main-47:/drawable/btn_sfx_on.png"
+    },
+    {
+        "merged": "com.example.doodlejump.app-merged_res-46:/drawable_btn_back_large.png.flat",
+        "source": "com.example.doodlejump.app-main-47:/drawable/btn_back_large.png"
+    },
+    {
+        "merged": "com.example.doodlejump.app-merged_res-46:/drawable_achievement_block_tier1_locked.png.flat",
+        "source": "com.example.doodlejump.app-main-47:/drawable/achievement_block_tier1_locked.png"
+    },
+    {
+        "merged": "com.example.doodlejump.app-merged_res-46:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.doodlejump.app-main-47:/mipmap-xhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.doodlejump.app-merged_res-46:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.example.doodlejump.app-main-47:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.doodlejump.app-merged_res-46:/mipmap-xxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.example.doodlejump.app-main-47:/mipmap-xxhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.example.doodlejump.app-merged_res-46:/mipmap-mdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.example.doodlejump.app-main-47:/mipmap-mdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.example.doodlejump.app-merged_res-46:/drawable_platform_spring.png.flat",
+        "source": "com.example.doodlejump.app-main-47:/drawable/platform_spring.png"
+    },
+    {
+        "merged": "com.example.doodlejump.app-merged_res-46:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.example.doodlejump.app-main-47:/mipmap-anydpi-v26/ic_launcher.xml"
+    }
+]

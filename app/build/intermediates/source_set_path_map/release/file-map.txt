@@ -1,0 +1,48 @@
+com.example.doodlejump.app-jetified-runtime-release-0 /Users/a1/.gradle/caches/transforms-3/04d0038ed3c0e8e129704716c8e3a019/transformed/jetified-runtime-release/res
+com.example.doodlejump.app-jetified-material-icons-core-release-1 /Users/a1/.gradle/caches/transforms-3/085176f96b3ee235f368b37277f4dc23/transformed/jetified-material-icons-core-release/res
+com.example.doodlejump.app-jetified-ui-unit-release-2 /Users/a1/.gradle/caches/transforms-3/12087342aa9d9777543230164d7711a8/transformed/jetified-ui-unit-release/res
+com.example.doodlejump.app-jetified-core-ktx-1.12.0-3 /Users/a1/.gradle/caches/transforms-3/16441b19e09f21087a557432049bdbb4/transformed/jetified-core-ktx-1.12.0/res
+com.example.doodlejump.app-lifecycle-livedata-core-2.7.0-4 /Users/a1/.gradle/caches/transforms-3/17e4dc94d5065f09c1897141f57f3bb9/transformed/lifecycle-livedata-core-2.7.0/res
+com.example.doodlejump.app-jetified-ui-graphics-release-5 /Users/a1/.gradle/caches/transforms-3/1aaf20abc4f69b104006977605ee8e67/transformed/jetified-ui-graphics-release/res
+com.example.doodlejump.app-jetified-lifecycle-viewmodel-ktx-2.7.0-6 /Users/a1/.gradle/caches/transforms-3/1cedda6b79b6e062ff9ec2bfb4b6406d/transformed/jetified-lifecycle-viewmodel-ktx-2.7.0/res
+com.example.doodlejump.app-jetified-activity-1.8.2-7 /Users/a1/.gradle/caches/transforms-3/1db7c5e5467a19c38294be70a3b8e572/transformed/jetified-activity-1.8.2/res
+com.example.doodlejump.app-jetified-material3-release-8 /Users/a1/.gradle/caches/transforms-3/200755c0360a7e305869a2a83670496d/transformed/jetified-material3-release/res
+com.example.doodlejump.app-navigation-runtime-2.7.6-9 /Users/a1/.gradle/caches/transforms-3/219146b5dd5653d333387746c85ed7af/transformed/navigation-runtime-2.7.6/res
+com.example.doodlejump.app-jetified-activity-compose-1.8.2-10 /Users/a1/.gradle/caches/transforms-3/24bc0fdff135485a0a0b8913aed237d0/transformed/jetified-activity-compose-1.8.2/res
+com.example.doodlejump.app-lifecycle-viewmodel-2.7.0-11 /Users/a1/.gradle/caches/transforms-3/357198af2842949410ddd0a5e37fb0cc/transformed/lifecycle-viewmodel-2.7.0/res
+com.example.doodlejump.app-jetified-savedstate-ktx-1.2.1-12 /Users/a1/.gradle/caches/transforms-3/38c7e903fe03e8add792cd8b672e4c2b/transformed/jetified-savedstate-ktx-1.2.1/res
+com.example.doodlejump.app-jetified-lifecycle-process-2.7.0-13 /Users/a1/.gradle/caches/transforms-3/3b509ac39bb0d46be1cc79964b85639a/transformed/jetified-lifecycle-process-2.7.0/res
+com.example.doodlejump.app-jetified-ui-release-14 /Users/a1/.gradle/caches/transforms-3/42f7ed57a50c7b53d0186bb78d8a327f/transformed/jetified-ui-release/res
+com.example.doodlejump.app-jetified-ui-text-release-15 /Users/a1/.gradle/caches/transforms-3/48f4d24f2a4300058d51c758559db8c1/transformed/jetified-ui-text-release/res
+com.example.doodlejump.app-jetified-profileinstaller-1.3.0-16 /Users/a1/.gradle/caches/transforms-3/4ac99cf6efb87ac701667f5408b3bc9b/transformed/jetified-profileinstaller-1.3.0/res
+com.example.doodlejump.app-jetified-runtime-saveable-release-17 /Users/a1/.gradle/caches/transforms-3/50de17ab20fa9413ea025da4f2bd1141/transformed/jetified-runtime-saveable-release/res
+com.example.doodlejump.app-jetified-material-ripple-release-18 /Users/a1/.gradle/caches/transforms-3/51f6ba6bc4aedfc3d7d70fc779f6ffa9/transformed/jetified-material-ripple-release/res
+com.example.doodlejump.app-jetified-navigation-compose-2.7.6-19 /Users/a1/.gradle/caches/transforms-3/5a563790d598b0026ecad7f3890ae5f7/transformed/jetified-navigation-compose-2.7.6/res
+com.example.doodlejump.app-jetified-annotation-experimental-1.4.0-20 /Users/a1/.gradle/caches/transforms-3/5dc9040aefb49c243ef88593c30b8348/transformed/jetified-annotation-experimental-1.4.0/res
+com.example.doodlejump.app-jetified-savedstate-1.2.1-21 /Users/a1/.gradle/caches/transforms-3/623b0c889db20cce79142b18651b521c/transformed/jetified-savedstate-1.2.1/res
+com.example.doodlejump.app-navigation-common-ktx-2.7.6-22 /Users/a1/.gradle/caches/transforms-3/639a703f8c59cd7bef87e980790841b9/transformed/navigation-common-ktx-2.7.6/res
+com.example.doodlejump.app-jetified-foundation-release-23 /Users/a1/.gradle/caches/transforms-3/6c8782dfa0590ec7c0aff3edba40b3a2/transformed/jetified-foundation-release/res
+com.example.doodlejump.app-jetified-ui-util-release-24 /Users/a1/.gradle/caches/transforms-3/7c4b4680bd92d8a64c1c9c96538e85c7/transformed/jetified-ui-util-release/res
+com.example.doodlejump.app-jetified-animation-release-25 /Users/a1/.gradle/caches/transforms-3/8d67af2014f55b8b36f47abc241a3b03/transformed/jetified-animation-release/res
+com.example.doodlejump.app-navigation-common-2.7.6-26 /Users/a1/.gradle/caches/transforms-3/8dd39e15f5e0802729183035df5e7e1b/transformed/navigation-common-2.7.6/res
+com.example.doodlejump.app-core-runtime-2.2.0-27 /Users/a1/.gradle/caches/transforms-3/8f4221d064f865eda2ec7d17ab39626b/transformed/core-runtime-2.2.0/res
+com.example.doodlejump.app-lifecycle-runtime-2.7.0-28 /Users/a1/.gradle/caches/transforms-3/b3c470ff68116581414e29117f7224b6/transformed/lifecycle-runtime-2.7.0/res
+com.example.doodlejump.app-jetified-foundation-layout-release-29 /Users/a1/.gradle/caches/transforms-3/b49577127ab0372e49c898037df25d84/transformed/jetified-foundation-layout-release/res
+com.example.doodlejump.app-navigation-runtime-ktx-2.7.6-30 /Users/a1/.gradle/caches/transforms-3/b5d9e7bb1887dc6379d1c916dfa4ed24/transformed/navigation-runtime-ktx-2.7.6/res
+com.example.doodlejump.app-jetified-startup-runtime-1.1.1-31 /Users/a1/.gradle/caches/transforms-3/b5ff740186f9a60bcfbc8d9a24db4815/transformed/jetified-startup-runtime-1.1.1/res
+com.example.doodlejump.app-jetified-animation-core-release-32 /Users/a1/.gradle/caches/transforms-3/b7b21aeee38330affb28ed8b2ba3232e/transformed/jetified-animation-core-release/res
+com.example.doodlejump.app-jetified-lifecycle-viewmodel-savedstate-2.7.0-33 /Users/a1/.gradle/caches/transforms-3/bfe30ba6bbae4b5da11163c388bceaeb/transformed/jetified-lifecycle-viewmodel-savedstate-2.7.0/res
+com.example.doodlejump.app-jetified-emoji2-1.3.0-34 /Users/a1/.gradle/caches/transforms-3/c36ea055e24c2985312866dedee66e43/transformed/jetified-emoji2-1.3.0/res
+com.example.doodlejump.app-core-1.12.0-35 /Users/a1/.gradle/caches/transforms-3/c41ae7cc93069362597b45c85644a762/transformed/core-1.12.0/res
+com.example.doodlejump.app-jetified-lifecycle-viewmodel-compose-2.7.0-36 /Users/a1/.gradle/caches/transforms-3/ca5abdcea352052af3194e8a343a94e6/transformed/jetified-lifecycle-viewmodel-compose-2.7.0/res
+com.example.doodlejump.app-jetified-ui-geometry-release-37 /Users/a1/.gradle/caches/transforms-3/cf59cf005f5fc94686804ebcab87ccef/transformed/jetified-ui-geometry-release/res
+com.example.doodlejump.app-jetified-lifecycle-runtime-ktx-2.7.0-38 /Users/a1/.gradle/caches/transforms-3/e26e0516e18fa3602cd2efcf137a0f30/transformed/jetified-lifecycle-runtime-ktx-2.7.0/res
+com.example.doodlejump.app-jetified-activity-ktx-1.8.2-39 /Users/a1/.gradle/caches/transforms-3/eb515e6becb9346937d284cc5851fda6/transformed/jetified-activity-ktx-1.8.2/res
+com.example.doodlejump.app-jetified-customview-poolingcontainer-1.0.0-40 /Users/a1/.gradle/caches/transforms-3/f3188b9944cabd97f87b885fc5cd1a41/transformed/jetified-customview-poolingcontainer-1.0.0/res
+com.example.doodlejump.app-jetified-ui-tooling-preview-release-41 /Users/a1/.gradle/caches/transforms-3/f8f313c8af2159a7f874686cdd403c5f/transformed/jetified-ui-tooling-preview-release/res
+com.example.doodlejump.app-resValues-42 /Users/a1/Desktop/дроид прилы/doodle-jump 2/app/build/generated/res/resValues/release
+com.example.doodlejump.app-packageReleaseResources-43 /Users/a1/Desktop/дроид прилы/doodle-jump 2/app/build/intermediates/incremental/release/packageReleaseResources/merged.dir
+com.example.doodlejump.app-packageReleaseResources-44 /Users/a1/Desktop/дроид прилы/doodle-jump 2/app/build/intermediates/incremental/release/packageReleaseResources/stripped.dir
+com.example.doodlejump.app-merged_res-45 /Users/a1/Desktop/дроид прилы/doodle-jump 2/app/build/intermediates/merged_res/release
+com.example.doodlejump.app-main-46 /Users/a1/Desktop/дроид прилы/doodle-jump 2/app/src/main/res
+com.example.doodlejump.app-release-47 /Users/a1/Desktop/дроид прилы/doodle-jump 2/app/src/release/res
